@@ -7,6 +7,8 @@ This is a hands-on session where you will be introduced to virtualization and co
 * [Docker](https://en.wikipedia.org/wiki/Docker_(software)) 
 * [Github Codespaces](https://github.com/features/codespaces)
 
+At the end of the session you will become familiar with three of the popular and easily accessible tools used by software developers for your future endeavours with opensource software in industry and/or academic research.
+
 ### Why Virtualbox?
 This is a hypervisor developed by Oracle Corporation supporting the creation and management of guest virtual machines running "Windows, Linux, [BSD](https://en.wikipedia.org/wiki/Berkeley_Software_Distribution), [OS/2](https://en.wikipedia.org/wiki/OS/2), Solaris, [Haiku](https://en.wikipedia.org/wiki/Haiku_(operating_system)), and [OSx86](https://en.wikipedia.org/wiki/Hackintosh),[[7]](https://en.wikipedia.org/wiki/VirtualBox#cite_note-DmYau-7) as well as limited virtualization of macOS guests on Apple hardware."
 
