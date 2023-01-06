@@ -26,3 +26,7 @@ There are several less, equally or more powerful systems for containerization an
 * root privilege isolation
 
 We will not delve into the details of the above, rather, we will look at basic usage of docker as an environment for development.
+
+### Why Codespaces?
+
+You can have access to fully configured development environments for free (upto 60 hours of computing time a month and 15 GB of storage) or more (upto 32 cores, paid). This can help in circumventing cost-prohibitive access to computing rsources. This development environment in the cloud can be customized according to your needs starting with provided templates. You should check [GitHub Student Developer Pack](https://education.github.com/pack) if you are a student or [GitHub Classroom](https://classroom.github.com/) if you are a teacher.
