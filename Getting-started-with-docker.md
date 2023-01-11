@@ -10,12 +10,12 @@ Many docker containers are available on [dockerhub](https://hub.docker.com/). Cl
 
 Task: Filter container images by checking `Linux` in the filter options. You will see all the major linux flavours available for pulling.
 
-We will start with an Ubuntu container. (You can choose any other flavour of linux, no bindings. The in-container commands will have to be suitably modified.). We can pull an Ubuntu container by typing (whatever follows the `$` symbol)
+We will start with an Ubuntu container. (You can choose any other flavour of linux, no bindings. The in-container commands will have to be suitably modified.). We can pull an Ubuntu container by typing 
 
 ```bash
-$ docker pull ubuntu
+docker pull ubuntu
 ```
-on your shell prompt. The `$` tells you that whatever follows it should be typed on the command prompt.
+on your shell prompt.
 
 
 This will pull the latest uploaded version of an Ubuntu container. 
@@ -25,14 +25,14 @@ This will pull the latest uploaded version of an Ubuntu container.
 If you need a specific version of Ubuntu, check the tags and use one. For example, if you need Ubuntu 22.04 LTS, 
 
 ```bash
-$ docker pull ubuntu:22.04
+docker pull ubuntu:22.04
 ```
 
 ### Listing our local images
 
 Type 
 ```bash
-$ docker images
+docker images
 ```
 
 
@@ -46,16 +46,16 @@ alpine                         latest    49176f190c7e   7 weeks ago    7.05MB
 $
 ```
 
-You see that I have three container images - `fedora:37`, `ubuntu:22.04` and `alpine:latest`. I got these using
+You see that I have three container images - `fedora:37`, `ubuntu:22.04` and `alpine:latest`. The `$` is my shell prompt here. I typed whatever follows it. I got the images using
 
 ```bash
-$ docker pull fedora:37
+docker pull fedora:37
 ```
 ```bash
-$ docker pull ubuntu:22.04
+docker pull ubuntu:22.04
 ```
 ```bash
-$ docker pull alpine
+docker pull alpine
 ```
 Questions
 * What is the default tag while pulling if you do not specify it?
