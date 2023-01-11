@@ -11,11 +11,13 @@ The best way to get started is to dive in.
 
 ## Installation
 
+(*Disclaimer:* Videos linked below are not mine. I have picked the top hits on Google from YouTube as an aid for installation.)
+
 There are a number of demonstrations about installing VirtualBox. The instructions might vary slightly according to the host platform you are on, that is, whether you are using Linux, Windows, macOS or Solaris. 
 
-* Ensure that `Virtualization` is enabled in your BIOS.
+* Ensure that `Virtualization` is enabled in your BIOS. (For example see https://www.youtube.com/watch?v=Bo5IqUXvyxQ)
 * Download the relevant binary for your system.
-* Install it. To help you with the installation, here are some links that demonstrate the installation (disclaimer: these videos are not mine. I have picked the top hits on Google from YouTube as an aid for your installation)
+* Install it. To help you with the installation, here are some links that demonstrate the installation 
   * Windows 10 : http://www.youtube.com/watch?v=8mns5yqMfZk
   * Windows 11 : https://www.youtube.com/watch?v=b866-7Y_0KQ
   * Linux : You will most likely find it in your package manager if you are using a popular flavour. I am not putting a link here because there are 600 active flavours of linux with 500 in the development phase. I do not know which one you are using!
