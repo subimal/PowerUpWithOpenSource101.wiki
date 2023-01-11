@@ -11,7 +11,7 @@ The best way to get started is to dive in.
 
 ## Installation
 
-(*Disclaimer:* Videos linked below are not mine. I have picked the top hits on Google from YouTube as an aid for installation.)
+*Disclaimer:* Videos linked below are not mine. I have picked the top hits on Google from YouTube as an aid for installation.
 
 There are a number of demonstrations about installing VirtualBox. The instructions might vary slightly according to the host platform you are on, that is, whether you are using Linux, Windows, macOS or Solaris. 
 
