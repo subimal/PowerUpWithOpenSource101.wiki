@@ -1,4 +1,4 @@
-* [Home] (https://github.com/subimal/PowerUpWithOpenSource101/wiki)
+* [Home](https://github.com/subimal/PowerUpWithOpenSource101/wiki)
 * [Powerup with open source](https://github.com/subimal/PowerUpWithOpenSource101/wiki/Power-up-with-open-source-101)
 * [The plan](https://github.com/subimal/PowerUpWithOpenSource101/wiki/The-plan)
 * [VirtualBox](https://github.com/subimal/PowerUpWithOpenSource101/wiki/VirtualBox)
