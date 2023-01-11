@@ -16,7 +16,7 @@ There are a number of demonstrations about installing VirtualBox. The instructio
 * Ensure that `Virtualization` is enabled in your BIOS.
 * Download the relevant binary for your system.
 * Install it. To help you with the installation, here are some links that demonstrate the installation (disclaimer: these videos are not mine. I have picked the top hits on Google from YouTube as an aid for your installation)
-  * [![Windows 10](http://img.youtube.com/vi/8mns5yqMfZk/0.jpg)](http://www.youtube.com/watch?v=8mns5yqMfZk "
+  * Windows 10 : [![Windows 10](http://img.youtube.com/vi/8mns5yqMfZk/0.jpg)](http://www.youtube.com/watch?v=8mns5yqMfZk "
 0:00 / 4:09
 How to Install VirtualBox on Windows 10 ")
   * Windows 11 : 
