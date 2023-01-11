@@ -38,12 +38,12 @@ $ docker images
 
 You will see something that looks like
 ```bash
-subimal@subimal:~$ docker images
+$ docker images
 REPOSITORY                     TAG       IMAGE ID       CREATED        SIZE
 fedora                         37        95b7a2603d3a   4 weeks ago    184MB
 ubuntu                         22.04     6b7dfa7e8fdb   4 weeks ago    77.8MB
 alpine                         latest    49176f190c7e   7 weeks ago    7.05MB
-subimal@subimal:~$
+$
 ```
 
 You see that I have three container images - `fedora:37`, `ubuntu:22.04` and `alpine:latest`. I got these using
@@ -57,7 +57,17 @@ $ docker pull ubuntu:22.04
 ```bash
 $ docker pull alpine
 ```
+Questions
+* What is the default tag while pulling if you do not specify it?
+* What is the size of the `ubuntu:22.04` image?
+* What is `alpine`?
+* I have the `ubuntu:22.04` container image. How do I use it?
 
-[Q] What is the default tag while pulling if you do not specify it?
+Here is how to use the ubuntu container image. You can use an image in several ways:
+* Spin up a container from the image.
+* Use this as a base image to build your environment.
 
-### 
+
+#### Spin up a container from an image
+
+#### Use it as a base image
