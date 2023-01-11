@@ -5,6 +5,7 @@ The hands-on session will introduce the participants to virtualization and conta
     * install Virtualbox
     * install a Linux OS of their choice
     * install tools like git and docker in the virtual box
+    * Prerequisite: Enabling `Virtualization` on your machine. (See the helper link for it in the [Installation](https://github.com/subimal/PowerUpWithOpenSource101/wiki/VirtualBox#installation) section.)
 * Docker
   * The participant will (in 2 hours)
     * Install docker on their system
