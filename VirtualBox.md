@@ -16,11 +16,9 @@ There are a number of demonstrations about installing VirtualBox. The instructio
 * Ensure that `Virtualization` is enabled in your BIOS.
 * Download the relevant binary for your system.
 * Install it. To help you with the installation, here are some links that demonstrate the installation (disclaimer: these videos are not mine. I have picked the top hits on Google from YouTube as an aid for your installation)
-  * Windows 10 : [![Windows 10](http://img.youtube.com/vi/8mns5yqMfZk/0.jpg)](http://www.youtube.com/watch?v=8mns5yqMfZk "
-0:00 / 4:09
-How to Install VirtualBox on Windows 10 ")
-  * Windows 11 : 
-  * Linux : 
-  * macOS : 
+  * Windows 10 : http://www.youtube.com/watch?v=8mns5yqMfZk
+  * Windows 11 : https://www.youtube.com/watch?v=b866-7Y_0KQ
+  * Linux : You will most likely find it in your package manager if you are using a popular flavour. I am not putting a link here because there are 600 active flavours of linux with 500 in the development phase. I do not know which one you are using!
+  * macOS : https://www.youtube.com/watch?v=lEvM-No4eQo 
 
 
