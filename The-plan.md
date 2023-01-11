@@ -2,10 +2,12 @@ The hands-on session will introduce the participants to virtualization and conta
 
 * Virtualbox
   * The participant will (in 1.5 hours)
-    * install Virtualbox
+    * install VirtualBox
     * install a Linux OS of their choice
     * install tools like git and docker in the virtual box
-    * Prerequisite: Enabling `Virtualization` on your machine. (See the helper link for it in the [Installation](https://github.com/subimal/PowerUpWithOpenSource101/wiki/VirtualBox#installation) section.)
+    * Prerequisites
+      * Enabling `Virtualization` on your machine. (See the helper link for it in the [Installation](https://github.com/subimal/PowerUpWithOpenSource101/wiki/VirtualBox#installation) section.)
+      * Have a Linux installer image ready, preferably any one of [Fedora](https://getfedora.org/en/workstation/), [Debian](https://www.debian.org/), [Ubuntu](https://ubuntu.com/download/desktop), [OpenSuse](https://www.opensuse.org/) or [Manjaro](https://manjaro.org/download/). These images are about 2GB in size. So have it ready with you to save time. (To avoid bandwidth congestion, please download an image and share with your friends.) 
 * Docker
   * The participant will (in 2 hours)
     * Install docker on their system
