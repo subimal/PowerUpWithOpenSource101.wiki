@@ -12,7 +12,7 @@ Please follow the instructions on https://docs.docker.com/engine/install/.
 You will most likely be able to install it through your package manager.
 
 ### Windows 
-A WLS 2 backend will let you install docker on your 64-bit Windows 10/11 machine. See https://docs.docker.com/desktop/install/windows-install/ for instructions.
+A WSL 2 backend will let you install docker on your 64-bit Windows 10/11 machine. See https://docs.docker.com/desktop/install/windows-install/ for instructions.
 
 ### macOS
 
